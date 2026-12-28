@@ -4,7 +4,7 @@
   <h4> - Don't trust Banks or Big Private servers, <del>CRYPTO</del> OWNERSHIP is the future</h4>
 
   <h4> - Drip some Eth for a juicy surprise -------> https://brabomarkets.com/ </h4>
-  <h4> - $BRB BETTING IS CURRENTLY LIVE! Bet and transact without your government even knowing, since they're clueless about tech! </h4>
+  <h4> - $BRB BETTING IS CURRENTLY LIVE! Bet and transact without your government even knowing, since they're clueless about tech! <a href="https://brabomarkets.com/dice">JUST FLIP IT!</a> </h4>
 
 
   
